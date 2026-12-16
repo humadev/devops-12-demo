@@ -14,7 +14,9 @@ RUN rm -rf /usr/local/lib/node_modules/npm \
            /usr/local/bin/npx \
            /usr/local/bin/corepack
 
-COPY src ./src
+COPY chown=node:node src ./src
+
+USER node
 
 EXPOSE 3000
 

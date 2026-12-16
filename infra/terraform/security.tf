@@ -28,7 +28,7 @@ resource "digitalocean_firewall" "demo_fw" {
   inbound_rule {
     protocol         = "tcp"
     port_range       = "5432"
-    source_addresses = ["0.0.0.0/0"]
+    source_addresses = ["10.10.2.0/24"]
   }
 
   outbound_rule {
