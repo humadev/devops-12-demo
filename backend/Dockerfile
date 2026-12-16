@@ -1,6 +1,6 @@
 # Versi AWAL yang sengaja rentan untuk demonstrasi DevSecOps
 # Instruksi `USER node` sengaja tidak disertakan agar ditangkap oleh `trivy config .` (AVD-DS-0002 - HIGH)
-FROM node:26-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
